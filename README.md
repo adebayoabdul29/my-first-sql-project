@@ -1,4 +1,4 @@
-# 🗄️ Talented 5 — My First Ever SQL Project | SQL Server
+# My First Ever SQL Project | SQL Server
 
 > My very first hands-on SQL project — designing and building a relational database from scratch for a group of 5 members, covering database creation, table design, data insertion, foreign key relationships, and basic querying.
 
@@ -10,18 +10,9 @@ This project marks the **beginning of my SQL journey**. It involved creating a f
 
 ---
 
-## 📂 Repository Structure
 
-```
-talented-5-sql-project/
-│
-├── SQLQuery3.sql       # Full SQL script
-└── README.md           # Project documentation
-```
 
----
-
-## 🗃️ Database Structure
+## Database Structure
 
 **Database Name:** `Talented_5`
 **Schema:** `Talented_5`
@@ -53,7 +44,7 @@ Stores address and location details of each member.
 
 ---
 
-## 👥 Members Recorded
+##  Members Recorded
 
 | Member ID | Name | City | State |
 |---|---|---|---|
@@ -66,7 +57,7 @@ Stores address and location details of each member.
 
 ---
 
-## 🔍 SQL Concepts Practised
+##  SQL Concepts Practised
 
 | Concept | What Was Done |
 |---|---|
@@ -85,7 +76,7 @@ Stores address and location details of each member.
 
 ---
 
-## 📝 Key Steps in the Project
+##  Key Steps in the Project
 
 **1. Database & Schema Setup**
 Created the `Talented_5` database and schema to organise all tables under a structured namespace.
@@ -110,7 +101,7 @@ Wrote SELECT queries on a Player table to retrieve all records, specific columns
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 | Tool | Purpose |
 |---|---|
@@ -119,23 +110,10 @@ Wrote SELECT queries on a Player table to retrieve all records, specific columns
 
 ---
 
-## 💭 Reflection
+##  Reflection
 
 > *This was my first ever SQL project — where I learnt the fundamentals of database design, table relationships, and data management. Every concept here laid the foundation for the more advanced SQL work I went on to do in my later projects.*
 
 ---
 
-## 👤 Author
 
-**Abdulfattah (Adebayo Abdulfatai Ayinde)**
-Data Analyst | Accounting Graduate | Interior Decorator
-
-> *"Turning raw numbers into meaningful stories."*
-
-- 🐙 GitHub: [@fattah-canvas](https://github.com/fattah-canvas)
-
----
-
-## 📝 License
-
-This project is for portfolio and educational purposes.
